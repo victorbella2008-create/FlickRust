@@ -1,0 +1,6 @@
+/target/
+/home/target/
+/home/dist/
+/home/node_modules/
+/home/gen/
+/view*.png

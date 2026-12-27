@@ -1,0 +1,5 @@
+# v0.20.0 performance preview
+Competitive preset: 1080p60, 25 Mbps, 60 seconds, selected encoder retained. Balanced 35 Mbps; Quality 60 Mbps. Competitive mode reduces capture status event frequency and defers automatic update checks when a configured game is running. Hidden/unfocused gallery refreshes are deferred until focus. Preview and thumbnail requests fail fast when their worker is busy. Installer uses logo lime #c8ff45.
+Existing engine already uses a reusable D3D11 texture and direct GPU copy at matching desktop resolution, bounded replay storage, background replay export and below-normal capture thread priority. Existing capture health reports missed scheduled frames.
+Not implemented: asynchronous NVENC submission, P1/AQ/B-frame controls, event-driven capture, asynchronous continuous-recording writes, new latency statistics or guaranteed frame loss elimination. NVENC uses a synchronous hand-written ABI; changing it safely requires SDK validation and Windows GPU testing. No FPS benchmark or Windows build was performed.
+Build using BUILD-ALL.bat on Windows with original signing key. Retain RustCord licence notices.

@@ -1,0 +1,1 @@
+Run BUILD-ALL.bat on Windows. Native Direct2D installer adapted from RustCord 0.4.60 for noncommercial use only. See setup/RUSTCORD-LICENSE.txt and setup/fonts/OFL.txt. Original signed Flick updater unchanged. English only. Windows build and runtime testing pending. Distribute the license notices alongside binaries.

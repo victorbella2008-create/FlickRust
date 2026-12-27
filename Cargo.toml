@@ -1,0 +1,40 @@
+[package]
+autobins=false
+name = "flick"
+version = "0.20.0"
+edition = "2021"
+
+[lib]
+name="flick_core"
+[build-dependencies]
+cc="1"
+[dev-dependencies]
+getrandom='0.4'
+[dependencies]
+sha2='0.10'
+zip={version='2',default-features=false,features=['deflate']}
+ureq = "3"
+ed25519-dalek = "2"
+self-replace = "1"
+tempfile = "3"
+
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+png="0.18"
+image={version="0.25",default-features=false,features=["jpeg"]}
+winapi={version="0.3.9", features=["std","libloaderapi","processthreadsapi","synchapi","handleapi","winuser","wingdi","winbase","fileapi","shellapi","d3d11","dxgi1_2","dxgi","d3dcommon","dxgiformat","dxgitype","mmdeviceapi","audioclient","audiosessiontypes","combaseapi","objbase","unknwnbase","winerror","mmreg","wtypesbase","propidl","guiddef"]}
+[profile.release]
+strip = true
+opt-level = 3
+
+
+
+
+
+
+
+
+
+
+
