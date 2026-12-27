@@ -99,3 +99,11 @@ Original third-party copyright and licence notices must be retained. Refer to th
 If you enjoy using Flick, consider starring the repository.
 
 **Record more. Lose less.**
+
+## Licensing
+
+Original Flick code is licensed under the MIT License.
+
+The RustCord-derived installer is licensed under the PolyForm Noncommercial License 1.0.0.
+
+Third-party components retain their respective licences. All applicable copyright and licence notices must be preserved.
